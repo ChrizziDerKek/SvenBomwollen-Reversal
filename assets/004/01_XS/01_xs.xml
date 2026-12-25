@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Sven004 version="1.0">
+
+	<package name="01_xs">
+
+		<dependencies>
+			<requires file="Sven004.dat" key="key" value="value"/>
+		</dependencies>
+
+		<levelsets>
+			<levelset name="Training" player="Sven">
+				<level name="Training 01" tileset="Cinema" map="01_xs/levels/tut1v01.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/grass.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Training 02" tileset="Cinema" map="01_xs/levels/tut1v02.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/grass.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Training 03" tileset="Cinema" map="01_xs/levels/tut1v03.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/grass.ogg"/>
+
+				<level name="Training 04" tileset="Cinema" map="01_xs/levels/tut1v04.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Training 05" tileset="Cinema" map="01_xs/levels/tut1v05.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/house.ogg"/>
+			</levelset>
+
+			<levelset name="Team-Training" player="Sven2">
+				<level name="Training 01" tileset="Cinema" map="01_xs/levels/tut1v01m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/grass.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Training 02" tileset="Cinema" map="01_xs/levels/tut1v02m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/grass.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Training 03" tileset="Cinema" map="01_xs/levels/tut1v03m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/grass.ogg"/>
+
+				<level name="Training 04" tileset="Cinema" map="01_xs/levels/tut1v04m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Training 05" tileset="Cinema" map="01_xs/levels/tut1v05m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/house.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Kino" player="Sven">
+				<level name="Kino 01" tileset="Cinema" map="01_xs/levels/cinesven01.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/grass.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/cars.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 02" tileset="Cinema" map="01_xs/levels/cinesven02.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 03" tileset="Cinema" map="01_xs/levels/cinesven03.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 04" tileset="Cinema" map="01_xs/levels/cinesven04.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/house.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/house.ogg"
+				a7="01_xs/sfx/house.ogg" 	a8="01_xs/sfx/house.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 05" tileset="Cinema" map="01_xs/levels/cinesven05.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/house.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/house.ogg"
+				a7="01_xs/sfx/house.ogg" 	a8="01_xs/sfx/house.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 06" tileset="Cinema" map="01_xs/levels/cinesven06.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/cellar.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 07" tileset="Cinema" map="01_xs/levels/cinesven07.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 08" tileset="Cinema" map="01_xs/levels/cinesven08.lvl"
+				a1="01_xs/sfx/grass.ogg" 	a2="01_xs/sfx/grass.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/cars.ogg" 	a5="01_xs/sfx/cars.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/grass.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team Kino" player="Sven2">
+				<level name="Kino 01" tileset="Cinema" map="01_xs/levels/cinesven01m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/grass.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/cars.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 02" tileset="Cinema" map="01_xs/levels/cinesven02m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 03" tileset="Cinema" map="01_xs/levels/cinesven03m.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 04" tileset="Cinema" map="01_xs/levels/cinesven04m.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/house.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/house.ogg"
+				a7="01_xs/sfx/house.ogg" 	a8="01_xs/sfx/house.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 05" tileset="Cinema" map="01_xs/levels/cinesven05m.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/house.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/house.ogg"
+				a7="01_xs/sfx/house.ogg" 	a8="01_xs/sfx/house.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 06" tileset="Cinema" map="01_xs/levels/cinesven06m.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/cellar.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 07" tileset="Cinema" map="01_xs/levels/cinesven07m.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 08" tileset="Cinema" map="01_xs/levels/cinesven08m.lvl"
+				a1="01_xs/sfx/grass.ogg" 	a2="01_xs/sfx/grass.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/cars.ogg" 	a5="01_xs/sfx/cars.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/grass.ogg"/>
+			</levelset>
+
+			<levelset name="Brømse Kino" player="Broemse">
+				<level name="Kino 01" tileset="Cinema" map="01_xs/levels/cinebroe01.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/grass.ogg" 	a8="01_xs/sfx/grass.ogg" 	a9="01_xs/sfx/grass.ogg"/>
+
+				<level name="Kino 02" tileset="Cinema" map="01_xs/levels/cinebroe02.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 03" tileset="Cinema" map="01_xs/levels/cinebroe03.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 04" tileset="Cinema" map="01_xs/levels/cinebroe04.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/house.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 05" tileset="Cinema" map="01_xs/levels/cinebroe05.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/house.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/house.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/house.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 06" tileset="Cinema" map="01_xs/levels/cinebroe06.lvl"
+				a1="01_xs/sfx/house.ogg" 	a2="01_xs/sfx/house.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/house.ogg" 	a5="01_xs/sfx/house.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+
+				<level name="Kino 07" tileset="Cinema" map="01_xs/levels/cinebroe07.lvl"
+				a1="01_xs/sfx/empty.ogg" 	a2="01_xs/sfx/empty.ogg" 	a3="01_xs/sfx/grass.ogg"
+				a4="01_xs/sfx/empty.ogg" 	a5="01_xs/sfx/empty.ogg" 	a6="01_xs/sfx/cars.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/house.ogg"/>
+
+				<level name="Kino 08" tileset="Cinema" map="01_xs/levels/cinebroe08.lvl"
+				a1="01_xs/sfx/grass.ogg" 	a2="01_xs/sfx/grass.ogg" 	a3="01_xs/sfx/empty.ogg"
+				a4="01_xs/sfx/cars.ogg" 	a5="01_xs/sfx/cars.ogg" 	a6="01_xs/sfx/empty.ogg"
+				a7="01_xs/sfx/empty.ogg" 	a8="01_xs/sfx/empty.ogg" 	a9="01_xs/sfx/empty.ogg"/>
+			</levelset>
+		</levelsets>
+
+		<tilesets>
+			<tileset name="cinema" background="01_xs/gfx_cinema/B_episode_finished.jpg">
+				<backtile file="01_xs/gfx_cinema/B_Empty.jpg"					frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_01.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_02.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_03.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_01.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_02.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_03.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_04.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_05.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_06.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_07.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_08.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_09.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_10.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Border_11.jpg"		frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Wall_01.jpg"			frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Wall_02.jpg"			frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Cinema_Wall_03.jpg"			frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Grass.jpg"					frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Grass_00.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Black.jpg"					frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest.jpg"					frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_00.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_01.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_02.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_03.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_04.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_05.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_06.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_07.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Forest_08.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water.jpg"					frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_01.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_02.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_03.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_04.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_05.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_06.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_07.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_08.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_09.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_10.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_11.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_12.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_13.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_14.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_15.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_16.jpg"				frames="1"/>
+				<backtile file="01_xs/gfx_cinema/B_Water_17.jpg"				frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Black.bmp"							frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black2.bmp"						frames="2"/>
+				<tile file="01_xs/gfx_cinema/Black3.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black4.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black5.bmp"						frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Border_Up01.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Up02.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Right01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Right02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Down01.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Down02.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Left01.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Left02.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Diagonal01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Diagonal02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Diagonal03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Border_Diagonal04.bmp"				frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Help_Plate.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/sheep_exit.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Teleporter01.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Teleporter02.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Teleporter03.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Trigger_Key.bmp"					frames="2"/>
+				<tile file="01_xs/gfx_cinema/Trigger_Switch.bmp"				frames="2"/>
+				<tile file="01_xs/gfx_cinema/Trigger_Button.bmp"				frames="2"/>
+
+				<tile file="01_xs/gfx_cinema/Mover_Car08.bmp"					frames="2"/>
+				<tile file="01_xs/gfx_cinema/Mover_Car11.bmp"					frames="2"/>
+				<tile file="01_xs/gfx_cinema/Mover_Car03.bmp"					frames="2"/>
+				<tile file="01_xs/gfx_cinema/Mover_Car04.bmp"					frames="2"/>
+				<tile file="01_xs/gfx_cinema/Mover_Train01.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Mover_Train06.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Mover_Train07.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Mover_Train04.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Mover_Train05.bmp"					frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Street.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Streetpole.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Traintracks.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Traintracks_Way.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Train_Sign.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Traingate01.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Traingate02.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Traingate03.bmp"					frames="1"/>
+				<tile file="01_xs/gfx_cinema/Traingate04.bmp"					frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Entrance01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Entrance02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Entrance03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Latern01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Latern02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Sign.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Trashbin.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_Bush03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_Bush04.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_Bush05.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Stone01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Stone02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Stone03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Stone04.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Out_Stone05.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_Tree01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_Tree02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way04.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way05.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way06.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way07.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way08.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way09.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way10.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way11.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Way12.bmp"				frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Cinema_Elevator_Door1.bmp"			frames="4"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Elevator_Door2.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Ground01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Ground02.bmp"				frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar_Deko01.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar_Deko02.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar_Deko03.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar_Deko04.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar04.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar05.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Bar06.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair04.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair05.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair06.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Chair07.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Door01.bmp"			frames="4"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Door02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Door_Wall01.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Door_Wall02.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Globe.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Phone.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Pillar01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Pillar02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Pillar03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Pillar04.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Pillar05.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Plant.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Rope01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Rope02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Rope03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Rope04.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Rope05.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Shelf01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Shelf02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Shelf03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Shelf04.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Shelf05.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Sofa01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Sofa02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Sofa03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Stairs01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Stairs02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Table.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Wall01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Hall_Wall02.bmp"			frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Balcony01.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Balcony02.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Screen01.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Screen02.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Screen03.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Seat01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Seat02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Seat03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Seat04.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Sign.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Wall_Deco.bmp"		frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Bag01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Bag02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Bag03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Besom.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Box01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Box02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Box03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Bucket01.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Bucket02.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Bucket03.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Camera.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Coathook.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Cupboard.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Poster.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Scoop.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Shelf.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Table.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Umbrella01.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Umbrella02.bmp"		frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Wall01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Storage_Wall02.bmp"			frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Black6.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Seat05.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Cinema_Theater_Seat06.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black7.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black8.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black9.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Black10.bmp"						frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree04.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree05.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree06.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Outdoor_FTree07.bmp"				frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Grass_01.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Grass_02.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Grass_03.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Grass_04.bmp"						frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Waterplant01.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Waterplant02.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Waterplant03.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Waterplant04.bmp"			frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Villa_Cellar_Bench1.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Villa_Cellar_Bench2.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Stone03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Stone04.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Stone05.bmp"				frames="1"/>
+
+				<tile file="01_xs/gfx_cinema/Barnyard_Fence01.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Fence02.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Fence03.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Fence04.bmp"				frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Fencedoor01.bmp"			frames="4"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Fencedoor02a.bmp"			frames="1"/>
+				<tile file="01_xs/gfx_cinema/Barnyard_Fencedoor02b.bmp"			frames="4"/>
+			</tileset>
+		</tilesets>
+	</package>
+</Sven004>

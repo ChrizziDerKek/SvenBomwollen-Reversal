@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Sven004 version="1.0">
+
+	<package name="04_Xmas2004">
+
+		<dependencies>
+			<requires file="Sven004.dat" key="key" value="value"/>
+		</dependencies>
+
+		<levelsets>
+			<levelset name="Sven XMas 01" player="Sven">
+				<level name="XMas 01" tileset="Winter" map="04_Xmas2004/levels/ice01.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 02" tileset="Winter" map="04_Xmas2004/levels/ice02.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/sub.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/sub.ogg"
+				a7="04_Xmas2004/sfx/sub.ogg" 	a8="04_Xmas2004/sfx/sub.ogg" 	a9="04_Xmas2004/sfx/sub.ogg"/>
+
+				<level name="XMas 03" tileset="Winter" map="04_Xmas2004/levels/ice03.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/bells.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 04" tileset="Winter" map="04_Xmas2004/levels/ice04.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 05" tileset="Winter" map="04_Xmas2004/levels/ice05.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 06" tileset="Winter" map="04_Xmas2004/levels/ice06.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/ice.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/empty.ogg" 	a6="04_Xmas2004/sfx/ice.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 07" tileset="Winter" map="04_Xmas2004/levels/ice07.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 08" tileset="Winter" map="04_Xmas2004/levels/ice08.lvl"
+				a1="04_Xmas2004/sfx/bells.ogg" 	a2="04_Xmas2004/sfx/bells.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/bells.ogg" 	a5="04_Xmas2004/sfx/bells.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team XMas 01" player="Sven2">
+				<level name="XMas 01" tileset="Winter" map="04_Xmas2004/levels/ice01m.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 02" tileset="Winter" map="04_Xmas2004/levels/ice02m.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/sub.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/sub.ogg"
+				a7="04_Xmas2004/sfx/sub.ogg" 	a8="04_Xmas2004/sfx/sub.ogg" 	a9="04_Xmas2004/sfx/sub.ogg"/>
+
+				<level name="XMas 03" tileset="Winter" map="04_Xmas2004/levels/ice03m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/bells.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 04" tileset="Winter" map="04_Xmas2004/levels/ice04m.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 05" tileset="Winter" map="04_Xmas2004/levels/ice05m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 06" tileset="Winter" map="04_Xmas2004/levels/ice06m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/ice.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/empty.ogg" 	a6="04_Xmas2004/sfx/ice.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 07" tileset="Winter" map="04_Xmas2004/levels/ice07m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 08" tileset="Winter" map="04_Xmas2004/levels/ice08m.lvl"
+				a1="04_Xmas2004/sfx/bells.ogg" 	a2="04_Xmas2004/sfx/bells.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/bells.ogg" 	a5="04_Xmas2004/sfx/bells.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven XMas 02" player="Sven">
+				<level name="XMas 01" tileset="Winter" map="04_Xmas2004/levels/ice09.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 02" tileset="Winter" map="04_Xmas2004/levels/ice10.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 03" tileset="Winter" map="04_Xmas2004/levels/ice11.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/sub.ogg" 	a3="04_Xmas2004/sfx/sub.ogg"
+				a4="04_Xmas2004/sfx/sub.ogg" 	a5="04_Xmas2004/sfx/sub.ogg" 	a6="04_Xmas2004/sfx/sub.ogg"
+				a7="04_Xmas2004/sfx/sub.ogg" 	a8="04_Xmas2004/sfx/sub.ogg" 	a9="04_Xmas2004/sfx/sub.ogg"/>
+
+				<level name="XMas 04" tileset="Winter" map="04_Xmas2004/levels/ice12.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 05" tileset="Winter" map="04_Xmas2004/levels/ice15.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/empty.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/bells.ogg" 	a8="04_Xmas2004/sfx/bells.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 06" tileset="Winter" map="04_Xmas2004/levels/ice16.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 07" tileset="Winter" map="04_Xmas2004/levels/ice13.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/ice.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 08" tileset="Winter" map="04_Xmas2004/levels/ice14.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team XMas 02" player="Sven2">
+				<level name="XMas 01" tileset="Winter" map="04_Xmas2004/levels/ice09m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 02" tileset="Winter" map="04_Xmas2004/levels/ice10m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 03" tileset="Winter" map="04_Xmas2004/levels/ice11m.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/sub.ogg" 	a3="04_Xmas2004/sfx/sub.ogg"
+				a4="04_Xmas2004/sfx/sub.ogg" 	a5="04_Xmas2004/sfx/sub.ogg" 	a6="04_Xmas2004/sfx/sub.ogg"
+				a7="04_Xmas2004/sfx/sub.ogg" 	a8="04_Xmas2004/sfx/sub.ogg" 	a9="04_Xmas2004/sfx/sub.ogg"/>
+
+				<level name="XMas 04" tileset="Winter" map="04_Xmas2004/levels/ice12m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 05" tileset="Winter" map="04_Xmas2004/levels/ice15m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/empty.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/bells.ogg" 	a8="04_Xmas2004/sfx/bells.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 06" tileset="Winter" map="04_Xmas2004/levels/ice16m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/empty.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 07" tileset="Winter" map="04_Xmas2004/levels/ice13m.lvl"
+				a1="04_Xmas2004/sfx/empty.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/empty.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/ice.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+
+				<level name="XMas 08" tileset="Winter" map="04_Xmas2004/levels/ice14m.lvl"
+				a1="04_Xmas2004/sfx/ice.ogg" 	a2="04_Xmas2004/sfx/ice.ogg" 	a3="04_Xmas2004/sfx/empty.ogg"
+				a4="04_Xmas2004/sfx/ice.ogg" 	a5="04_Xmas2004/sfx/ice.ogg" 	a6="04_Xmas2004/sfx/empty.ogg"
+				a7="04_Xmas2004/sfx/empty.ogg" 	a8="04_Xmas2004/sfx/empty.ogg" 	a9="04_Xmas2004/sfx/empty.ogg"/>
+			</levelset>
+		</levelsets>
+
+		<tilesets>
+			<tileset name="winter" background="04_Xmas2004/gfx_winter/B_episode_finished.jpg">
+				<backtile file="04_Xmas2004/gfx_winter/B_Empty.jpg"						frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice.jpg"						frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_01.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_02.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_03.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_04.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_05.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_06.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_07.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ice_08.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Snow.jpg"						frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water.jpg"						frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_01.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_02.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_03.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_04.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_05.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_06.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_07.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_08.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_09.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_10.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_11.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_12.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_13.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_14.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_15.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_16.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Water_17.jpg"					frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Soil.jpg"						frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Wall_Igloo01.jpg"				frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Wall_Igloo02.jpg"				frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Wall_Shanty01.jpg"				frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Wall_Shanty02.jpg"				frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Wall_Submarine01.jpg"			frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Wall_Submarine02.jpg"			frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Ground_Submarine.jpg"			frames="1"/>
+				<backtile file="04_Xmas2004/gfx_winter/B_Black.jpg"						frames="1"/>
+
+				<tile file="04_Xmas2004/gfx_winter/Black.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Black2.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Black3.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Black6.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Black7.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Black10.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Up01.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Up02.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Right01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Right02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Down01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Down02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Left01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Left02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Diagonal01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Diagonal02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Diagonal03.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Border_Diagonal04.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Help_Plate.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Car01.bmp"						frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Car02.bmp"						frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Car03.bmp"						frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Car04.bmp"						frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Train01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Train04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Train05.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Train06.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Train07.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Mover_Tree.bmp"						frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Traintracks.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Traintracks_Way.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Train_Sign.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Traingate01.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Traingate02.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Traingate03.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Traingate04.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Street.bmp"							frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Streetpole.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Teleporter01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Teleporter02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Teleporter03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Trigger_Key.bmp"						frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Trigger_Switch.bmp"					frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Trigger_Button.bmp"					frames="2"/>
+				<tile file="04_Xmas2004/gfx_winter/Sheep_exit.bmp"						frames="1"/>
+				
+				<tile file="04_Xmas2004/gfx_winter/igloo_bed.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_cabinet01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_chair01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_chair02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_oven.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_refrigerator.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_sofa.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_table.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_tv.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_wall01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_wall02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_wall03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/igloo_wall04.bmp"					frames="1"/>
+				
+				<tile file="04_Xmas2004/gfx_winter/shanty_bed.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_cabinet01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_cabinet02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_chair01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_chair02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_microwave.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_table.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_tv.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_walrus.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_wall01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/shanty_wall02.bmp"					frames="1"/>
+				
+				<tile file="04_Xmas2004/gfx_winter/submarine_bed.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_cabinet01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_cabinet02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_cabinet03.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_cabinet04.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_cabinet05.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_cabinet06.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_detector01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_detector02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_detector03.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_door01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_fire_extinguisher.bmp"		frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing03.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing04.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing05.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing06.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing07.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing08.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing09.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing10.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_flashing11.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_handwheel01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_handwheel02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_huddle01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_huddle02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_huddle03.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_huddle04.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_huddle05.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_lamp01a.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_lamp01b.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_monitor.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_periscope01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_periscope02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing03.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing04.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing05a.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing05b.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing06a.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing06b.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing06c.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing06d.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing07a.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing07b.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing07c.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing08.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing09.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing10.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_valve01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_valve02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_window01.bmp"				frames="1"/>
+				
+				<tile file="04_Xmas2004/gfx_winter/Barnyard_Sign01d.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_barr1.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_barr2.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_barr3.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_barr4.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_bush1.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_bush2.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_canoe.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_clothesline.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence01a.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence01b.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence01c.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence01d.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence01e.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02a.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02b.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02c.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02d.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02e.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02f.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02g.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence02h.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fence04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_fireplace.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_framehouse01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_framehouse02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift05.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift06.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift07.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift08.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift09.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift10.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_gift11.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hill01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hill02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hill03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hill04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hill05.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump05.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump06.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump07.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump08.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump09.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump10.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump11.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump12.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump13.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump14.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_hump15.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_igloo01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_igloo02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_igloo02a.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_igloo03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_igloo04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mailbox.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound05.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound06.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound07.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound08.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound09.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_mound10.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_nest1.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_nest2.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_picnictable01.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_picnictable02.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_powerengine.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_racket.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_radiotower.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_refrigerator.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_river.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_rudolph01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_rudolph02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_rudolph03.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_rudolph04.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_santa_claus.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_shanty.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sign1.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sledge01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sledge02a.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sledge02b.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sledge02c.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sledge02d.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_sledge02e.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowballs.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman01.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman03.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman04.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman05.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman06.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman07.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowman08.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowmobile01a.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowmobile01b.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowplough.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_snowshoe.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_stub01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_stub02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_stub03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_submarine.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tent.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree01.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree02.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree03.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree04.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree05.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree06.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree07.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree08.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree09.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tree10.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_tv.bmp"						frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_whale01a.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_whale01b.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_woodpiles.bmp"				frames="1"/>
+
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_canoe2.bmp"					frames="1"/>		
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_framehouse01door.bmp"		frames="4"/>
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_shanty_door.bmp"				frames="4"/>
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_submarine02.bmp"				frames="1"/>
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_tree11.bmp"					frames="1"/>
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_tree12.bmp"					frames="1"/>		
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_whale02a.bmp"				frames="1"/>	 
+				<tile file="04_Xmas2004/gfx_Winter/Outdoor_whale02b.bmp"				frames="1"/>	 
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing11.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing12.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing13.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing14.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing15.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/submarine_plumbing16.bmp"			frames="1"/>
+				<tile file="04_Xmas2004/gfx_winter/Outdoor_submarine03.bmp"				frames="4"/>
+			</tileset>
+		</tilesets>
+	</package>
+</Sven004>

@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Sven004 version="1.0">
+
+	<package name="02_xl">
+
+		<dependencies>
+			<requires file="Sven004.dat" key="key" value="value"/>
+		</dependencies>
+
+		<levelsets>
+			<levelset name="Sven Fabrik" player="Sven">
+				<level name="Fabrik 01" tileset="factory" map="02_xl/levels/Factsven01.lvl"
+				a1="02_xl/sfx/grass.ogg" 	a2="02_xl/sfx/grass.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/cars.ogg" 	a5="02_xl/sfx/cars.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 02" tileset="factory" map="02_xl/levels/Factsven02.lvl"
+				a1="02_xl/sfx/grass.ogg" 	a2="02_xl/sfx/grass.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/cars.ogg" 	a5="02_xl/sfx/cars.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/house.ogg" 	a8="02_xl/sfx/house.ogg" 	a9="02_xl/sfx/factory.ogg"/>
+
+				<level name="Fabrik 03" tileset="factory" map="02_xl/levels/Factsven03.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/factory.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/factory.ogg" 	a6="02_xl/sfx/factory.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/house.ogg" 	a9="02_xl/sfx/factory.ogg"/>
+
+				<level name="Fabrik 04" tileset="factory" map="02_xl/levels/Factsven04.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/train.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/empty.ogg" 	a6="02_xl/sfx/train.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/house.ogg"/>
+				
+				<level name="Fabrik 05" tileset="factory" map="02_xl/levels/Factsven05.lvl"
+				a1="02_xl/sfx/train.ogg" 	a2="02_xl/sfx/train.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/train.ogg" 	a5="02_xl/sfx/train.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 06" tileset="factory" map="02_xl/levels/Factsven06.lvl"
+				a1="02_xl/sfx/house.ogg" 	a2="02_xl/sfx/factory.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/factory.ogg" 	a5="02_xl/sfx/factory.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/train.ogg" 	a8="02_xl/sfx/train.ogg" 	a9="02_xl/sfx/train.ogg"/>
+
+				<level name="Fabrik 07" tileset="factory" map="02_xl/levels/Factsven07.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/house.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/factory.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/house.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 08" tileset="factory" map="02_xl/levels/Factsven08.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/grass.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team Fabrik" player="Sven2">
+				<level name="Fabrik 01" tileset="factory" map="02_xl/levels/Factsven01m.lvl"
+				a1="02_xl/sfx/grass.ogg" 	a2="02_xl/sfx/grass.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/cars.ogg" 	a5="02_xl/sfx/cars.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 02" tileset="factory" map="02_xl/levels/Factsven02m.lvl"
+				a1="02_xl/sfx/grass.ogg" 	a2="02_xl/sfx/grass.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/cars.ogg" 	a5="02_xl/sfx/cars.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/house.ogg" 	a8="02_xl/sfx/house.ogg" 	a9="02_xl/sfx/factory.ogg"/>
+
+				<level name="Fabrik 03" tileset="factory" map="02_xl/levels/Factsven03m.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/factory.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/factory.ogg" 	a6="02_xl/sfx/factory.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/house.ogg" 	a9="02_xl/sfx/factory.ogg"/>
+
+				<level name="Fabrik 04" tileset="factory" map="02_xl/levels/Factsven04m.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/train.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/empty.ogg" 	a6="02_xl/sfx/train.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/house.ogg"/>
+				
+				<level name="Fabrik 05" tileset="factory" map="02_xl/levels/Factsven05m.lvl"
+				a1="02_xl/sfx/train.ogg" 	a2="02_xl/sfx/train.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/train.ogg" 	a5="02_xl/sfx/train.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 06" tileset="factory" map="02_xl/levels/Factsven06m.lvl"
+				a1="02_xl/sfx/house.ogg" 	a2="02_xl/sfx/factory.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/factory.ogg" 	a5="02_xl/sfx/factory.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/train.ogg" 	a8="02_xl/sfx/train.ogg" 	a9="02_xl/sfx/train.ogg"/>
+
+				<level name="Fabrik 07" tileset="factory" map="02_xl/levels/Factsven07m.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/house.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/factory.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/house.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 08" tileset="factory" map="02_xl/levels/Factsven08m.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/grass.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+			</levelset>
+
+
+			<levelset name="Wøtan Fabrik" player="Wotan">
+				<level name="Fabrik 01" tileset="factory" map="02_xl/levels/Factwo00.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/cars.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 02" tileset="factory" map="02_xl/levels/Factwo01.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/grass.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 03" tileset="factory" map="02_xl/levels/Factwo02.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/cars.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/empty.ogg" 	a6="02_xl/sfx/cars.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 04" tileset="factory" map="02_xl/levels/Factwo03.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/cars.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/train.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/train.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+				
+				<level name="Fabrik 05" tileset="factory" map="02_xl/levels/Factwo04.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/empty.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/train.ogg" 	a8="02_xl/sfx/train.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 06" tileset="factory" map="02_xl/levels/Factwo05.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/grass.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/empty.ogg" 	a6="02_xl/sfx/cars.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 07" tileset="factory" map="02_xl/levels/Factwo06.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/train.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/empty.ogg" 	a5="02_xl/sfx/train.ogg" 	a6="02_xl/sfx/empty.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/cars.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+
+				<level name="Fabrik 08" tileset="factory" map="02_xl/levels/Factwo07.lvl"
+				a1="02_xl/sfx/empty.ogg" 	a2="02_xl/sfx/empty.ogg" 	a3="02_xl/sfx/empty.ogg"
+				a4="02_xl/sfx/grass.ogg" 	a5="02_xl/sfx/grass.ogg" 	a6="02_xl/sfx/grass.ogg"
+				a7="02_xl/sfx/empty.ogg" 	a8="02_xl/sfx/empty.ogg" 	a9="02_xl/sfx/empty.ogg"/>
+			</levelset>
+		</levelsets>
+
+
+		<tilesets>
+			<tileset name="factory" background="02_xl/gfx_factory/B_episode_finished.jpg">
+				<backtile file="02_xl/gfx_factory/B_Empty.jpg"				frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Ground.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Wall01.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Wall02.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Wall03.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Wall04.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Wall05.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Factory_Wall06.jpg"		frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Black.jpg"				frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Grass.jpg"				frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Grass_00.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest.jpg"				frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_00.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_01.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_02.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_03.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_04.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_05.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_06.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_07.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Forest_08.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water.jpg"				frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_01.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_02.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_03.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_04.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_05.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_06.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_07.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_08.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_09.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_10.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_11.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_12.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_13.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_14.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_15.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_16.jpg"			frames="1"/>
+				<backtile file="02_xl/gfx_factory/B_Water_17.jpg"			frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Black.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black2.bmp"					frames="2"/>
+				<tile file="02_xl/gfx_factory/Black3.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black4.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black5.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black6.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black7.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black8.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black9.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Black10.bmp"					frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Border_Up01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Up02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Right01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Right02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Down01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Down02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Left01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Left02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Diagonal01.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Diagonal02.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Diagonal03.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Border_Diagonal04.bmp"		frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Help_Plate.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/sheep_exit.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Teleporter01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Teleporter02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Teleporter03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Trigger_Key.bmp"				frames="2"/>
+				<tile file="02_xl/gfx_factory/Trigger_Switch.bmp"			frames="2"/>
+				<tile file="02_xl/gfx_factory/Trigger_Button.bmp"			frames="2"/>
+
+				<tile file="02_xl/gfx_factory/Mover_Car01.bmp"				frames="2"/>
+				<tile file="02_xl/gfx_factory/Mover_Car06.bmp"				frames="2"/>
+				<tile file="02_xl/gfx_factory/Mover_Car03.bmp"				frames="2"/>
+				<tile file="02_xl/gfx_factory/Mover_Car04.bmp"				frames="2"/>
+				<tile file="02_xl/gfx_factory/Mover_Train01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Train06.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Train07.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Train04.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Train05.bmp"			frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Street.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Streetpole.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Traintracks.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Traintracks_Way.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Train_Sign.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Traingate01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Traingate02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Traingate03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Traingate04.bmp"				frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Factory_Inside_Analyser.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bag01.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bag02.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bag03.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrel01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrel02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrier01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrier02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrier03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrier04.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrier05.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Barrier06.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Base.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bottle.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Box01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Box02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Box03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Box04.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Box05.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bronzedwarf01.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bronzedwarf02.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bronzedwarf03.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bronzedwarf04.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bronzedwarf05.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Bucket.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Clay01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Clay02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Colourbucket01.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Colourbucket02.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Door01.bmp"			frames="4"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Door02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Dwarf01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Dwarf02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Dwarf03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Furnace.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Hammertest.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Infodesk01.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Infodesk02.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Infomaterial01.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Infomaterial02.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Lift01.bmp"			frames="4"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Lift02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage00.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage04.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage05.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage06.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage07.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage08.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage09.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Etage10.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Little_Wall01.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Little_Wall02.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Little_Wall03.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Lunchbox.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Mixer.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Platform.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Productionline01.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Productionline02.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Productionline03.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Productionline04.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Productionline_End01.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Productionline_End02.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Rack01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Rack02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Sign01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Sign02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_sign03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Sign04.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Skull.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Stairs01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Stairs02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Stone01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Stone02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Stool.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Table.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Tool01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Tool02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Tool03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Tool04.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Transporter01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Transporter02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Wall01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Wall02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Wall03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Wall04.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Window01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Window02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Window03.bmp"				frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Barrier01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Barrier02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Barrier03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Big_Dwarf01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Big_Dwarf02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Big_Dwarf03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Box.bmp"					frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Dwarf_Balustrade.bmp"		frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Entrance01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Entrance02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Entrance03.bmp"			frames="4"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Gate.bmp"					frames="4"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Fence01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Fence02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Fence03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Wall01.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Wall02.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Wall03.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Wall04.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Wall05.bmp"				frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Outdoor_Wall06.bmp"				frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Outdoor_Way01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way04.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way05.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way06.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way07.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way08.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way09.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way10.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way11.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Way12.bmp"			frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Outdoor_FTree01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_FTree02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_FTree03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_FTree04.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_FTree05.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_FTree06.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_FTree07.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Bush01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Bush02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Bush03.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Bush04.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Bush05.bmp"			frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Mover_Productionline01.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline02.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline03.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline04.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline05.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline06.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline07.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline08.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline09.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Mover_Productionline10.bmp"	frames="1"/>
+
+				<tile file="02_xl/gfx_factory/Outdoor_Tree01.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Outdoor_Tree02.bmp"			frames="1"/>
+				<tile file="02_xl/gfx_factory/Barnyard_Waterplant01.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Barnyard_Waterplant02.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Barnyard_Waterplant03.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Barnyard_Waterplant04.bmp"	frames="1"/>
+				<tile file="02_xl/gfx_factory/Factory_Inside_Boden.bmp"		frames="1"/>
+
+			</tileset>
+		</tilesets>
+	</package>
+</Sven004>

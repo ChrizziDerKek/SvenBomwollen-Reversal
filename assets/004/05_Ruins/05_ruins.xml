@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Sven004 version="1.0">
+
+	<package name="05_ruins">
+
+		<dependencies>
+			<requires file="Sven004.dat" key="key" value="value"/>
+		</dependencies>
+
+		<levelsets>
+		<levelset name="Sven Ruinen 01" player="Sven">
+				<level name="Ruinen 01" tileset="Ruins" map="05_ruins/levels/ostsven01.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/train.ogg" 		a5="05_ruins/sfx/train.ogg" 		a6="05_ruins/sfx/train.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 02" tileset="Ruins" map="05_ruins/levels/ostsven02.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/river.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/river.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 03" tileset="Ruins" map="05_ruins/levels/ostsven03.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/river.ogg"/>
+
+				<level name="Ruinen 04" tileset="Ruins" map="05_ruins/levels/ostsven04.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/river.ogg" 		a8="05_ruins/sfx/river.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 05" tileset="Ruins" map="05_ruins/levels/ostsven05.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/cars.ogg" 			a8="05_ruins/sfx/cars.ogg" 			a9="05_ruins/sfx/cars.ogg"/>
+
+				<level name="Ruinen 06" tileset="Ruins" map="05_ruins/levels/ostsven06.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/river.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/river.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 07" tileset="Ruins" map="05_ruins/levels/ostsven07.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/river.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/river.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 08" tileset="Ruins" map="05_ruins/levels/ostsven08.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/river.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/river.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+			</levelset>
+
+		<levelset name="Sven Team Ruinen 01" player="Sven2">
+				<level name="Ruinen 01" tileset="Ruins" map="05_ruins/levels/ostsven01m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/train.ogg" 		a5="05_ruins/sfx/train.ogg" 		a6="05_ruins/sfx/train.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 02" tileset="Ruins" map="05_ruins/levels/ostsven02m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/river.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/river.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 03" tileset="Ruins" map="05_ruins/levels/ostsven03m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/river.ogg"/>
+
+				<level name="Ruinen 04" tileset="Ruins" map="05_ruins/levels/ostsven04m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/river.ogg" 		a8="05_ruins/sfx/river.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 05" tileset="Ruins" map="05_ruins/levels/ostsven05m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/cars.ogg" 			a8="05_ruins/sfx/cars.ogg" 			a9="05_ruins/sfx/cars.ogg"/>
+
+				<level name="Ruinen 06" tileset="Ruins" map="05_ruins/levels/ostsven06m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/train.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/river.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 07" tileset="Ruins" map="05_ruins/levels/ostsven07m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/train.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/cars.ogg" 			a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 08" tileset="Ruins" map="05_ruins/levels/ostsven08m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/cars.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/river.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+			</levelset>
+	
+			<levelset name="Sven Ruinen 02" player="Sven">
+				<level name="Ruinen 01" tileset="Ruins" map="05_ruins/levels/ostsven09.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/train.ogg" 		a5="05_ruins/sfx/train.ogg" 		a6="05_ruins/sfx/train.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 02" tileset="Ruins" map="05_ruins/levels/ostsven10.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/train.ogg"/>
+
+				<level name="Ruinen 03" tileset="Ruins" map="05_ruins/levels/ostsven11.lvl"
+				a1="05_ruins/sfx/river.ogg" 		a2="05_ruins/sfx/river.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/river.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 04" tileset="Ruins" map="05_ruins/levels/ostsven12.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 05" tileset="Ruins" map="05_ruins/levels/ostsven13.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/river.ogg" 		a8="05_ruins/sfx/river.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 06" tileset="Ruins" map="05_ruins/levels/ostsven14.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 07" tileset="Ruins" map="05_ruins/levels/ostsven15.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/river.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/train.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 08" tileset="Ruins" map="05_ruins/levels/ostsven16.lvl"
+				a1="05_ruins/sfx/river.ogg" 		a2="05_ruins/sfx/river.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/river.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team Ruinen 02" player="Sven2">
+				<level name="Ruinen 01" tileset="Ruins" map="05_ruins/levels/ostsven09m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/train.ogg" 		a5="05_ruins/sfx/train.ogg" 		a6="05_ruins/sfx/train.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 02" tileset="Ruins" map="05_ruins/levels/ostsven10m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/train.ogg"/>
+
+				<level name="Ruinen 03" tileset="Ruins" map="05_ruins/levels/ostsven11m.lvl"
+				a1="05_ruins/sfx/river.ogg" 		a2="05_ruins/sfx/river.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/river.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 04" tileset="Ruins" map="05_ruins/levels/ostsven12m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 05" tileset="Ruins" map="05_ruins/levels/ostsven13m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/river.ogg" 		a8="05_ruins/sfx/river.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 06" tileset="Ruins" map="05_ruins/levels/ostsven14m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 07" tileset="Ruins" map="05_ruins/levels/ostsven15m.lvl"
+				a1="05_ruins/sfx/empty.ogg" 		a2="05_ruins/sfx/empty.ogg" 		a3="05_ruins/sfx/river.ogg"
+				a4="05_ruins/sfx/empty.ogg" 		a5="05_ruins/sfx/empty.ogg" 		a6="05_ruins/sfx/train.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+
+				<level name="Ruinen 08" tileset="Ruins" map="05_ruins/levels/ostsven16m.lvl"
+				a1="05_ruins/sfx/river.ogg" 		a2="05_ruins/sfx/river.ogg" 		a3="05_ruins/sfx/empty.ogg"
+				a4="05_ruins/sfx/river.ogg" 		a5="05_ruins/sfx/river.ogg" 		a6="05_ruins/sfx/empty.ogg"
+				a7="05_ruins/sfx/empty.ogg" 		a8="05_ruins/sfx/empty.ogg" 		a9="05_ruins/sfx/empty.ogg"/>
+			</levelset>
+		</levelsets>
+
+		<tilesets>
+			<tileset name="Ruins" background="05_ruins/gfx_ruins/B_episode_finished.jpg">
+				<backtile file="05_ruins/gfx_ruins/B_Empty.jpg"						frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Grass.jpg"						frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Grass_00.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Black.jpg"						frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water.jpg"						frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_01.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_02.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_03.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_04.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_05.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_06.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_07.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_08.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_09.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_10.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_11.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_12.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_13.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_14.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_15.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_16.jpg"					frames="1"/>
+				<backtile file="05_ruins/gfx_ruins/B_Water_17.jpg"					frames="1"/>
+
+				<tile file="05_ruins/gfx_Ruins/Black.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black2.bmp"							frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Black3.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black4.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black5.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black6.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black7.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black8.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black9.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Black10.bmp"							frames="1"/>
+
+				<tile file="05_ruins/gfx_Ruins/Border_Up01.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Up02.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Right01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Right02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Down01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Down02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Left01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Left02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Diagonal01.bmp"				frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Diagonal02.bmp"				frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Diagonal03.bmp"				frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Border_Diagonal04.bmp"				frames="1"/>
+
+				<tile file="05_ruins/gfx_Ruins/Help_Plate.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/sheep_exit.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Teleporter01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Teleporter02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Teleporter03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Trigger_Key.bmp"						frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Trigger_Switch.bmp"					frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Trigger_Button.bmp"					frames="2"/>
+
+				<tile file="05_ruins/gfx_Ruins/Mover_Car01.bmp"						frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Car02.bmp"						frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Car03.bmp"						frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Car04.bmp"						frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Train01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Train02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Train03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Train04.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Train05.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Tree.bmp"						frames="2"/>
+
+				<tile file="05_ruins/gfx_Ruins/Street.bmp"							frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Streetpole.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Traintracks.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Traintracks_Way.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Train_Sign.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Traingate01.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Traingate02.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Traingate03.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Traingate04.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way04.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way05.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way06.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way07.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way08.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way09.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way10.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way11.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_way12.bmp"					frames="1"/>
+
+				<tile file="05_ruins/gfx_Ruins/Ruins_Plate01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Plate02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Plate03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Stone01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Stone02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Stone03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Stone04.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Stone05.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Stone06.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/outdoor_Tree01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/outdoor_Tree02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_Bush03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_Bush04.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Outdoor_Bush05.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall01.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall02.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall02b.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall03.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall04.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall04b.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall05.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall06.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall07.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall08.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall09.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall10.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall11.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall12.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall12b.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall13.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall14.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall15.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall16.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall17.bmp"					frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Wall18.bmp"					frames="1"/>
+				
+				<tile file="05_ruins/gfx_Ruins/cloud_01.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/cloud_02.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/cloud_03.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/cloud_04.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/cloud_05.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/bridge_01.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/bridge_02.bmp"						frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/barnyard_waterplant01.bmp"			frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/barnyard_waterplant02.bmp"			frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/barnyard_waterplant03.bmp"			frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/barnyard_waterplant04.bmp"			frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/barnyard_rowboat.bmp"				frames="1"/>
+				<tile file="05_ruins/gfx_Ruins/Mover_Barrel.bmp"					frames="2"/>
+				<tile file="05_ruins/gfx_Ruins/Ruins_Barrel.bmp"					frames="10"/>
+			</tileset>
+		</tilesets>
+	</package>
+</Sven004>

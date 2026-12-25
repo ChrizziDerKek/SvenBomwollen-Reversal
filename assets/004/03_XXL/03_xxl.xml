@@ -1,0 +1,1480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Sven004 version="1.0">
+
+	<package name="03_xxl">
+
+		<dependencies>
+			<requires file="Sven004.dat" key="key" value="value"/>
+		</dependencies>
+
+		<levelsets>
+			<levelset name="Sven Bauernhof" player="Sven">
+				<level name="Bauernhof 01" tileset="Farm" map="03_xxl/levels/farmsven01.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/grass.ogg"/>
+
+				<level name="Bauernhof 02" tileset="Farm" map="03_xxl/levels/farmsven02.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/forest.ogg" 	a8="03_xxl/sfx/grass.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 03" tileset="Farm" map="03_xxl/levels/farmsven03.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/forest.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/forest.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 04" tileset="Farm" map="03_xxl/levels/farmsven04.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/cellar.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 05" tileset="Farm" map="03_xxl/levels/farmsven05.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/barn.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/barn.ogg"
+				a7="03_xxl/sfx/barn.ogg" 	a8="03_xxl/sfx/barn.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 06" tileset="Farm" map="03_xxl/levels/farmsven06.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/forest.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/forest.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 07" tileset="Farm" map="03_xxl/levels/farmsven07.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/cellar.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 08" tileset="Farm" map="03_xxl/levels/farmsven08.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/barn.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/barn.ogg"
+				a7="03_xxl/sfx/barn.ogg" 	a8="03_xxl/sfx/barn.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+
+			<levelset name="Lars Bauernhof" player="Lars">
+				<level name="Bauernhof 01" tileset="Farm" map="03_xxl/levels/farmlars01.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 02" tileset="Farm" map="03_xxl/levels/farmlars02.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 03" tileset="Farm" map="03_xxl/levels/farmlars03.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/barn.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/barn.ogg"
+				a7="03_xxl/sfx/barn.ogg" 	a8="03_xxl/sfx/barn.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 04" tileset="Farm" map="03_xxl/levels/farmlars04.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/forest.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/forest.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 05" tileset="Farm" map="03_xxl/levels/farmlars05.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 06" tileset="Farm" map="03_xxl/levels/farmlars06.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 07" tileset="Farm" map="03_xxl/levels/farmlars07.lvl"
+				a1="03_xxl/sfx/cars.ogg" 	a2="03_xxl/sfx/cars.ogg" 	a3="03_xxl/sfx/grass.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cars.ogg"
+				a7="03_xxl/sfx/tunnel.ogg" 	a8="03_xxl/sfx/tunnel.ogg" 	a9="03_xxl/sfx/cars.ogg"/>
+
+				<level name="Bauernhof 08" tileset="Farm" map="03_xxl/levels/farmlars08.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/field.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Alien Team Bauernhof" player="Alien2">
+				<level name="Bauernhof 01" tileset="Farm" map="03_xxl/levels/farmalien01m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 02" tileset="Farm" map="03_xxl/levels/farmalien02m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 03" tileset="Farm" map="03_xxl/levels/farmalien03m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/barn.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/barn.ogg"
+				a7="03_xxl/sfx/barn.ogg" 	a8="03_xxl/sfx/barn.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 04" tileset="Farm" map="03_xxl/levels/farmalien04m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/forest.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/forest.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Bauernhof 05" tileset="Farm" map="03_xxl/levels/farmalien05m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 06" tileset="Farm" map="03_xxl/levels/farmalien06m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cellar.ogg"
+				a7="03_xxl/sfx/house.ogg" 	a8="03_xxl/sfx/house.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Bauernhof 07" tileset="Farm" map="03_xxl/levels/farmalien07m.lvl"
+				a1="03_xxl/sfx/cars.ogg" 	a2="03_xxl/sfx/cars.ogg" 	a3="03_xxl/sfx/grass.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/cars.ogg"
+				a7="03_xxl/sfx/tunnel.ogg" 	a8="03_xxl/sfx/tunnel.ogg" 	a9="03_xxl/sfx/cars.ogg"/>
+
+				<level name="Bauernhof 08" tileset="Farm" map="03_xxl/levels/farmalien08m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/field.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Villa" player="Sven">
+				<level name="Villa 01" tileset="villa" map="03_xxl/levels/villasven01.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 02" tileset="villa" map="03_xxl/levels/villasven02.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/house.ogg" 	a5="03_xxl/sfx/house.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 03" tileset="villa" map="03_xxl/levels/villasven03.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/house.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Villa 04" tileset="villa" map="03_xxl/levels/villasven04.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/cellar.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/cellar.ogg" 	a8="03_xxl/sfx/cellar.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Villa 05" tileset="villa" map="03_xxl/levels/villasven05.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/cellar.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 06" tileset="villa" map="03_xxl/levels/villasven06.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 07" tileset="villa" map="03_xxl/levels/villasven07.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/house.ogg" 	a5="03_xxl/sfx/house.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 08" tileset="villa" map="03_xxl/levels/villasven08.lvl"
+				a1="03_xxl/sfx/grass.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/cars.ogg" 	a5="03_xxl/sfx/cars.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team Villa" player="Sven2">
+				<level name="Villa 01" tileset="villa" map="03_xxl/levels/villasven01.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 02" tileset="villa" map="03_xxl/levels/villasven02.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/house.ogg" 	a5="03_xxl/sfx/house.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 03" tileset="villa" map="03_xxl/levels/villasven03.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/house.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Villa 04" tileset="villa" map="03_xxl/levels/villasven04.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/cellar.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/cellar.ogg" 	a8="03_xxl/sfx/cellar.ogg" 	a9="03_xxl/sfx/house.ogg"/>
+
+				<level name="Villa 05" tileset="villa" map="03_xxl/levels/villasven05.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/cellar.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 06" tileset="villa" map="03_xxl/levels/villasven06.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 07" tileset="villa" map="03_xxl/levels/villasven07.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/house.ogg" 	a5="03_xxl/sfx/house.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Villa 08" tileset="villa" map="03_xxl/levels/villasven08.lvl"
+				a1="03_xxl/sfx/grass.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/cars.ogg" 	a5="03_xxl/sfx/cars.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Norwegen" player="Sven">
+				<level name="Norwegen 01" tileset="norway" map="03_xxl/levels/Norsven01.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/river.ogg" 	a3="03_xxl/sfx/river.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/river.ogg" 	a8="03_xxl/sfx/river.ogg" 	a9="03_xxl/sfx/river.ogg"/>
+
+				<level name="Norwegen 02" tileset="norway" map="03_xxl/levels/Norsven02.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 03" tileset="norway" map="03_xxl/levels/Norsven03.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 04" tileset="norway" map="03_xxl/levels/Norsven04.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/river.ogg" 	a8="03_xxl/sfx/river.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 05" tileset="norway" map="03_xxl/levels/Norsven05.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/river.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 06" tileset="norway" map="03_xxl/levels/Norsven06.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/river.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 07" tileset="norway" map="03_xxl/levels/Norsven07.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/river.ogg" 	a3="03_xxl/sfx/river.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/river.ogg" 	a8="03_xxl/sfx/river.ogg" 	a9="03_xxl/sfx/river.ogg"/>
+
+				<level name="Norwegen 08" tileset="norway" map="03_xxl/levels/Norsven08.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team Norwegen" player="Sven2">
+				<level name="Norwegen 01" tileset="norway" map="03_xxl/levels/Norsven01m.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/river.ogg" 	a3="03_xxl/sfx/river.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/river.ogg" 	a8="03_xxl/sfx/river.ogg" 	a9="03_xxl/sfx/river.ogg"/>
+
+				<level name="Norwegen 02" tileset="norway" map="03_xxl/levels/Norsven02m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 03" tileset="norway" map="03_xxl/levels/Norsven03m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 04" tileset="norway" map="03_xxl/levels/Norsven04m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/river.ogg" 	a8="03_xxl/sfx/river.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 05" tileset="norway" map="03_xxl/levels/Norsven05m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/river.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/empty.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 06" tileset="norway" map="03_xxl/levels/Norsven06m.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/river.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="Norwegen 07" tileset="norway" map="03_xxl/levels/Norsven07m.lvl"
+				a1="03_xxl/sfx/river.ogg" 	a2="03_xxl/sfx/river.ogg" 	a3="03_xxl/sfx/river.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/river.ogg"
+				a7="03_xxl/sfx/river.ogg" 	a8="03_xxl/sfx/river.ogg" 	a9="03_xxl/sfx/river.ogg"/>
+
+				<level name="Norwegen 08" tileset="norway" map="03_xxl/levels/Norsven08m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+			</levelset>
+
+			<levelset name="Sven UFO" player="Sven">
+				<level name="UFO 01" tileset="farm" map="03_xxl/levels/ufosven01.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 02" tileset="farm" map="03_xxl/levels/ufosven02.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/alien2.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/forest.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 03" tileset="alienufo" map="03_xxl/levels/ufosven03.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 04" tileset="farm" map="03_xxl/levels/ufosven04.lvl"
+				a1="03_xxl/sfx/field.ogg" 	a2="03_xxl/sfx/field.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/train.ogg" 	a5="03_xxl/sfx/train.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 05" tileset="alienufo" map="03_xxl/levels/ufosven05.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 06" tileset="alienufo" map="03_xxl/levels/ufosven06.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/field.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 07" tileset="alienufo" map="03_xxl/levels/ufosven07.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 08" tileset="alienufo" map="03_xxl/levels/ufosven08.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+			</levelset>
+
+			<levelset name="Sven Team UFO" player="Sven2">
+				<level name="UFO 01" tileset="farm" map="03_xxl/levels/ufosven01m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 02" tileset="farm" map="03_xxl/levels/ufosven02m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/alien2.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/forest.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 03" tileset="alienufo" map="03_xxl/levels/ufosven03m.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 04" tileset="farm" map="03_xxl/levels/ufosven04m.lvl"
+				a1="03_xxl/sfx/field.ogg" 	a2="03_xxl/sfx/field.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/train.ogg" 	a5="03_xxl/sfx/train.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 05" tileset="alienufo" map="03_xxl/levels/ufosven05m.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 06" tileset="alienufo" map="03_xxl/levels/ufosven06m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/field.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/river.ogg" 	a5="03_xxl/sfx/river.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+	
+				<level name="UFO 07" tileset="alienufo" map="03_xxl/levels/ufosven07m.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 08" tileset="alienufo" map="03_xxl/levels/ufosven08m.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+			</levelset>
+
+			<levelset name="Alien UFO" player="Alien">
+				<level name="UFO 01" tileset="farm" map="03_xxl/levels/ufoalien01.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 02" tileset="farm" map="03_xxl/levels/ufoalien02.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 03" tileset="farm" map="03_xxl/levels/ufoalien03.lvl"
+				a1="03_xxl/sfx/alien2.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/train.ogg" 	a5="03_xxl/sfx/train.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 04" tileset="alienufo" map="03_xxl/levels/ufoalien04.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 05" tileset="farm" map="03_xxl/levels/ufoalien05.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/forest.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/forest.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 06" tileset="farm" map="03_xxl/levels/ufoalien06.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/alien2.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 07" tileset="farm" map="03_xxl/levels/ufoalien07.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/alien2.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/forest.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 08" tileset="alienufo" map="03_xxl/levels/ufoalien08.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+			</levelset>
+
+			<levelset name="Alien Team UFO" player="Alien2">
+				<level name="UFO 01" tileset="farm" map="03_xxl/levels/ufoalien01m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 02" tileset="farm" map="03_xxl/levels/ufoalien02m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/grass.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 03" tileset="farm" map="03_xxl/levels/ufoalien03m.lvl"
+				a1="03_xxl/sfx/alien2.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/train.ogg" 	a5="03_xxl/sfx/train.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 04" tileset="alienufo" map="03_xxl/levels/ufoalien04m.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+
+				<level name="UFO 05" tileset="farm" map="03_xxl/levels/ufoalien05m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/forest.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/empty.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/empty.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/forest.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 06" tileset="farm" map="03_xxl/levels/ufoalien06m.lvl"
+				a1="03_xxl/sfx/forest.ogg" 	a2="03_xxl/sfx/grass.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/grass.ogg" 	a5="03_xxl/sfx/alien2.ogg" 	a6="03_xxl/sfx/house.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 07" tileset="farm" map="03_xxl/levels/ufoalien07m.lvl"
+				a1="03_xxl/sfx/empty.ogg" 	a2="03_xxl/sfx/empty.ogg" 	a3="03_xxl/sfx/empty.ogg"
+				a4="03_xxl/sfx/alien2.ogg" 	a5="03_xxl/sfx/forest.ogg" 	a6="03_xxl/sfx/forest.ogg"
+				a7="03_xxl/sfx/empty.ogg" 	a8="03_xxl/sfx/empty.ogg" 	a9="03_xxl/sfx/empty.ogg"/>
+
+				<level name="UFO 08" tileset="alienufo" map="03_xxl/levels/ufoalien08m.lvl"
+				a1="03_xxl/sfx/alien1.ogg" 	a2="03_xxl/sfx/alien1.ogg" 	a3="03_xxl/sfx/alien1.ogg"
+				a4="03_xxl/sfx/alien1.ogg" 	a5="03_xxl/sfx/alien1.ogg" 	a6="03_xxl/sfx/alien1.ogg"
+				a7="03_xxl/sfx/alien1.ogg" 	a8="03_xxl/sfx/alien1.ogg" 	a9="03_xxl/sfx/alien1.ogg"/>
+			</levelset>
+		</levelsets>
+
+
+		<tilesets>
+			<tileset name="Farm" background="03_xxl/gfx_farm/B_episode_finished.jpg">
+				<backtile file="03_xxl/gfx_Farm/B_Empty.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Grass.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Grass_00.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Clay_Straw.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Concrete.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_unused.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_unused.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Barn.jpg"						frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Black.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre.jpg"						frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_00.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_01.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_02.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_03.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_04.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_05.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_06.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_07.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Acre_08.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Forest_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Cornfield_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_01.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_02.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_03.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_04.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_05.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_06.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_07.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_08.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_09.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_10.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_11.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_12.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_13.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_14.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_15.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_16.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_Farm/B_Water_17.jpg"					frames="1"/>
+
+				<tile file="03_xxl/gfx_farm/Black.bmp"							frames="1"/>
+				<tile file="03_xxl/gfx_farm/Water.bmp"							frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Up01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Up02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Right01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Right02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Down01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Down02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Left01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Left02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Diagonal01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Diagonal02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Diagonal03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Border_Diagonal04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Help_Plate.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Teleporter01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Teleporter02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Teleporter03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Trigger_Key.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Trigger_Switch.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Trigger_Button.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Mover_Car01.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Mover_Car02.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Mover_Car10.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Mover_Car04.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_farm/Mover_Train01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Mover_Train02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Mover_Train03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Mover_Train04.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Mover_Train05.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Mover_Tree.bmp"						frames="2"/>
+
+				<tile file="03_xxl/gfx_farm/Street.bmp"							frames="1"/>
+				<tile file="03_xxl/gfx_farm/Streetpole.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Traintracks.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Traintracks_Way.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Train_Sign.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Tunnel01.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Tunnel02.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Traingate01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Traingate02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Traingate03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Traingate04.bmp"					frames="1"/>
+
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall1b.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall2b.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall4.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Wall5.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Bed.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Bucked.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Cabinet01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Cabinet02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Carpet.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Chair01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Chair02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Door1.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Door2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Frisson.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Hallclock.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Hallstand.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Oven1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Oven2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Picture01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Picture02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Picture03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Picture04.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Picture05.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Table.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Toys.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Window01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Window01b.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Window02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House_Window02b.bmp"		frames="1"/>
+
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Wall1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Wall2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Wall3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Wall4.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Wall5.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Boxes1.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Boxes2.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Loft01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Loft02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Loft03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Poster1.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Poster2.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Shelf.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Table.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Vehicle1.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Vehicle2.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Vehicle3.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Vehicle4.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factory_Vehicle5.bmp"		frames="1"/>
+
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall1b.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall4.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall5.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Wall5b.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Ambos.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Barrel.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Box01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Box02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Chips01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Chips02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Fence01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Fence02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Fence03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Fence04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Heybox01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Heybox02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Pillar01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Pillar02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Poster01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Poster02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Rope.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Scythe.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Shelfs.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Table.bmp"			frames="1"/>
+
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Wall01.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Wall02.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Wall03.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Floor.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Bar.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Egg01.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Egg02.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Egg03.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Nest01.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Nest02.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Nest03.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Nest04.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse_Poster.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Chickenhouse02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factoryroof.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factorywall01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factorywall02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Factorywall03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_House.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Housedoor.bmp"				frames="4"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Bag01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Bag02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Bag03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Bag04.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Bag05.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Feeder.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Waterdispenser.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wood01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wood02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wood03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fence01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fence02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fence03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fence04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fencedoor01.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fencedoor02a.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Fencedoor02b.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Doghouse.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Frisson.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Pole.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Footstool.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Letterbox.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Rake.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sandbox.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_FTree07.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/outdoor_tree01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/outdoor_tree02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_Bush01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_Bush02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_Bush03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_Bush04.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Outdoor_Bush05.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Plant01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Plant02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Plant03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Plant04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone07.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone08.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Stone09.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Bridge.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Grass_01.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Grass_02.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Grass_03.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Grass_04.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Black3.bmp"							frames="1"/>
+				<tile file="03_xxl/gfx_farm/sheep_exit.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Waterplant01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Waterplant02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Waterplant03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Waterplant04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Rowboat.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign01b.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign01c.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign01d.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Sign03b.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Strawbundle01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Strawbundle02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Strawbundle03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Strawbundle04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Strawbundle05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Strawbundle06.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Tractor01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Tractor02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Tractor03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way04.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way05.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way06.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way07.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way08.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way09.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way10.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way11.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Way12.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wrecked_Ufo01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wrecked_Ufo02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wrecked_Ufo03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wrecked_Ufo04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Black2.bmp"							frames="2"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Barn_Pillar03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_farm/Barnyard_Wrecked_Ufo03b.bmp"		frames="1"/>
+			</tileset>
+
+
+			<tileset name="villa" background="03_xxl/gfx_villa/B_episode_finished.jpg">
+				<backtile file="03_xxl/gfx_villa/B_Empty.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Cellar_Ground1.jpg"	frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Cellar_Ground2.jpg"	frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Cellar_Wall1.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Cellar_Wall2.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Hall_Ground.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Hall_Wall1.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Hall_Wall2.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Library_Ground.jpg"	frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_unused.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_unused.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Living_Ground.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_unused.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_unused.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Outdoor_Wall1.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Outdoor_Wall2.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Outdoor_Wall3.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Villa_Outdoor_Wall4.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Black.jpg"					frames="1"/>
+
+				<backtile file="03_xxl/gfx_villa/B_Grass.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Grass_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Forest_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_09.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_10.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_11.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_12.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_13.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_14.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_15.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_16.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_villa/B_Water_17.jpg"				frames="1"/>
+
+				<tile file="03_xxl/gfx_villa/Black.bmp"							frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black2.bmp"						frames="2"/>
+				<tile file="03_xxl/gfx_villa/Black3.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black4.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black5.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black6.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black7.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black8.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black9.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Black10.bmp"						frames="1"/>
+
+				<tile file="03_xxl/gfx_villa/Border_Up01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Up02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Right01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Right02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Down01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Down02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Left01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Left02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Diagonal01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Diagonal02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Diagonal03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_villa/Border_Diagonal04.bmp"				frames="1"/>
+
+				<tile file="03_xxl/gfx_villa/Help_Plate.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/sheep_exit.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Teleporter01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Teleporter02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Teleporter03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Trigger_Key.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_villa/Trigger_Switch.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_villa/Trigger_Button.bmp"				frames="2"/>
+
+				<tile file="03_xxl/gfx_villa/Mover_Car07.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_villa/Mover_Car02.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_villa/Mover_Car03.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_villa/Mover_Car04.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_villa/Mover_Train01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Mover_Train02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Mover_Train03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Mover_Train04.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Mover_Train05.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Mover_Tree.bmp"					frames="2"/>
+
+				<tile file="03_xxl/gfx_villa/Street.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_villa/Streetpole.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Traintracks.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Traintracks_Way.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_villa/Train_Sign.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Traingate01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Traingate02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Traingate03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_villa/Traingate04.bmp"					frames="1"/>
+
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Barrel.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Bench1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Bench2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board06.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board07.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board08.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Board09.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Bottle1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Bottle2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Bottle3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Bottle4.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Corkscrew.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Entrance.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Pillar.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Podiumbook.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Spiderweb.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Wall1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Wall2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Window1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Window2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Cellar_Window3.bmp"			frames="1"/>
+
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Bear.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Buckler.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Curtain1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Curtain2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Door1.bmp"				frames="4"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Door2.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Moosehead1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Moosehead2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Picture1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Picture2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Pillar.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Showcase.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Stairs1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Stairs2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Sword1.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Sword2.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Sword3.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Sword4.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Trap.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Flag01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Flag02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Flag03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Chimney2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_Villa/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Wall1.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Wall2.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Window1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Window2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Window3.bmp"			frames="1"/>
+
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Book1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Book2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Book3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Book4.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Book5.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Book6.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Bookshelf1.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Bookshelf2.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Bookshelf3.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Carpet.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Cellarentrance.bmp"	frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Chair1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Chair2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Chair3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Ladder.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Lamp1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Lamp2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Showcase.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Table1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Table2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_Villa/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Window1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Window2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Library_Window3.bmp"			frames="1"/>
+
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Armchair.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Bar1.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Bar2.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Bearskin.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Carpet.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Chair.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Chimney.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Panel.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Phone.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Poster.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Pot.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Stool.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Table1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Living_Table2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_Villa/_unused.bmp"						frames="1"/>
+
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Wall1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Wall2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Window01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Window02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Window03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Camera1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Camera2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Gate.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_House1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_House2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_House3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Latern.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Pole.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Small_Wall1.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Small_Wall2.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Small_Wall3.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Small_Wall4.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Small_Wall5.bmp"		frames="1"/>
+
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush06.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush07.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush08.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush09.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush10.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush11.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bush12.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Tree01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Tree02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Tree03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way04.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way05.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way06.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way07.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way08.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way09.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way10.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way11.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_Way12.bmp"					frames="1"/>
+                                                                            	
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Outdoor_FTree07.bmp"				frames="1"/>
+                                                                            	
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Picture3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Curtain3.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Hall_Curtain4.bmp"			frames="1"/>
+                                                                            	
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bridge01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Outdoor_Bridge02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Barnyard_Waterplant01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Barnyard_Waterplant02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Barnyard_Waterplant03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Barnyard_Waterplant04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Ground01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Ground02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_Villa/Villa_Ground03.bmp"				frames="1"/>
+
+			</tileset>
+
+
+			<tileset name="norway" background="03_xxl/gfx_norway/B_episode_finished.jpg">
+				<backtile file="03_xxl/gfx_norway/B_Empty.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Grass.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Grass_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Black.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_09.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_10.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_11.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_12.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_13.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_14.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_15.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_16.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_norway/B_Water_17.jpg"				frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/Black.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black2.bmp"						frames="2"/>
+				<tile file="03_xxl/gfx_norway/Black3.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black4.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black5.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black6.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black7.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black8.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black9.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Black10.bmp"						frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/Border_Up01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Up02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Right01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Right02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Down01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Down02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Left01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Left02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Diagonal01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Diagonal02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Diagonal03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Border_Diagonal04.bmp"			frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/Help_Plate.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/sheep_exit.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Teleporter01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Teleporter02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Teleporter03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Trigger_Key.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_norway/Trigger_Switch.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_norway/Trigger_Button.bmp"				frames="2"/>
+
+				<tile file="03_xxl/gfx_norway/Mover_Car01.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_norway/Mover_Car06.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_norway/Mover_Car09.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_norway/Mover_Car04.bmp"					frames="2"/>
+				<tile file="03_xxl/gfx_norway/Mover_Train01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Mover_Train02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Mover_Train03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Mover_Train04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Mover_Train05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Mover_Tree.bmp"					frames="2"/>
+
+				<tile file="03_xxl/gfx_norway/Street.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/Streetpole.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Traintracks.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Traintracks_Way.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Train_Sign.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Traingate01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Traingate02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Traingate03.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/Traingate04.bmp"					frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/bridge_01.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/bridge_02.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_norway/cloud_01.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/cloud_02.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/cloud_03.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/cloud_04.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/cloud_05.bmp"						frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Bucked.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Cabinet01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Cabinet02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Carpet.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Chair01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Chair02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Door1.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Door2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Hallclock.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Hallstand.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Oven1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Oven2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Table.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall04.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall05.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall06.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Wall07.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Window01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Window02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Window03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_House_Window04.bmp"		frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/_unused.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_norway/sylvie_house_01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/sylvie_house_02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/sylvie_house_door.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_norway/norway_out_wood01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/norway_out_wood02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/norway_out_wood03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_norway/norway_out_bath.bmp"				frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/Barnyard_Bridge.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Bush01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Bush02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Bush03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Bush04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Bush05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Rowboat.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone07.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone08.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Stone09.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_FTree07.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Tree01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Tree02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Waterplant01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Waterplant02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Waterplant03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Waterplant04.bmp"		frames="1"/>
+
+				<tile file="03_xxl/gfx_norway/Barnyard_Fence01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Fence02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Fence03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Fence04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Fencedoor01.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Fencedoor02a.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_norway/Barnyard_Fencedoor02b.bmp"		frames="4"/>
+
+				<tile file="03_xxl/gfx_norway/Outdoor_Way01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way07.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way08.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way09.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way10.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way11.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_norway/Outdoor_Way12.bmp"				frames="1"/>
+			</tileset>
+
+
+			<tileset name="Alienufo" background="03_xxl/gfx_alienufo/B_episode_finished.jpg">
+				<backtile file="03_xxl/gfx_alienufo/B_Empty.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo_Wall01.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo_Wall02.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo_Wall03.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo_Wall04.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo_Wall05.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Alienufo_Wall06.jpg"		frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Black.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Grass.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Grass_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre.jpg"					frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_00.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Acre_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_00.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_01.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_02.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_03.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_04.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_05.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_06.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_07.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Forest_08.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_00.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_01.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_02.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_03.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_04.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_05.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_06.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_07.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Cornfield_08.jpg"			frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_01.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_02.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_03.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_04.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_05.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_06.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_07.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_08.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_09.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_10.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_11.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_12.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_13.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_14.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_15.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_16.jpg"				frames="1"/>
+				<backtile file="03_xxl/gfx_alienufo/B_Water_17.jpg"				frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/Black.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black2.bmp"						frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Black3.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black4.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black5.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black6.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black7.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black8.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black9.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Black10.bmp"					frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/Border_Up01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Up02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Right01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Right02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Down01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Down02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Left01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Left02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Diagonal01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Diagonal02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Diagonal03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Border_Diagonal04.bmp"			frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/Help_Plate.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/sheep_exit.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Teleporter01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Teleporter02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Teleporter03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Trigger_Key.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Trigger_Switch.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Trigger_Button.bmp"				frames="2"/>
+
+				<tile file="03_xxl/gfx_alienufo/Mover_Car01.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Car02.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Car03.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Car04.bmp"				frames="2"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Train01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Train06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Train07.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Train04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Train05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Mover_Tree.bmp"					frames="2"/>
+
+				<tile file="03_xxl/gfx_alienufo/Street.bmp"						frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Streetpole.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Traintracks.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Traintracks_Way.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Train_Sign.bmp"					frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Traingate01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Traingate02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Traingate03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Traingate04.bmp"				frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fence01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fence02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fence03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fence04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fencedoor01.bmp"		frames="4"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fencedoor02a.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Fencedoor02b.bmp"		frames="4"/>
+
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree06.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_FTree07.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Tree01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Tree02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Bush01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Bush02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Bush03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Bush04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Outdoor_Bush05.bmp"				frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Strawbundle04.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Strawbundle05.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Strawbundle06.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Strawbundle01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corn_strawball_01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corn_strawball_02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corn_strawball_03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corn_strawball_04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corncycle_01.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corncycle_02.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corncycle_03.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corncycle_04.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corncycle_05.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corncycle_06.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/corn_scarecrow.bmp"				frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Wrecked_Ufo01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Wrecked_Ufo02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Wrecked_Ufo03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Wrecked_Ufo04.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/Barnyard_Wrecked_Ufo03b.bmp"	frames="1"/>
+
+				<tile file="03_xxl/gfx_alienufo/alienufo_Wall01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Wall02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Armchair1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Armchair2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Chair1.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Chair2.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Docked_Ufo.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Door01.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Door02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Fence01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Fence02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Fence03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Fence04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Fence05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Ground01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Ground02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Ground03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Lamp01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object02.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object06.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object07.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object08.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object09.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object10.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object11.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object12.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object13.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_object14.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object15.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object16.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object17.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object18.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object19.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object20.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object21.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object22.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object23.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object24.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object25.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object26.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object27.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Pipe.bmp"				frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Stool01.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Teleporter01.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Teleporter02.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Teleporter03.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Teleporter04.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Teleporter05.bmp"		frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Teleporter06.bmp"		frames="4"/>
+
+				<tile file="03_xxl/gfx_alienufo/alienufo_Door03.bmp"			frames="4"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Fence06.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Object28.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Wall03.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Wall04.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/alienufo_Wall05.bmp"			frames="1"/>
+				<tile file="03_xxl/gfx_alienufo/ufo.bmp"						frames="1"/>
+			</tileset>
+		</tilesets>
+	</package>
+</Sven004>
