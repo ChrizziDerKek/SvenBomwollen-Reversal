@@ -440,3 +440,21 @@ rebuild_working_copy/
 _experimental/
 research/
 rebuild/screenshots/
+
+# Keep maintained guides; raw research/evidence remains local.
+!/docs/
+/docs/*
+!/docs/VERIFIED_FORMAT.md
+!/rebuild/research/
+/rebuild/research/*
+!/rebuild/research/004/
+/rebuild/research/004/*
+!/rebuild/research/004/REPORT.md
+!/rebuild/research/004/PROGRESS.md
+!/rebuild/research/xxx/
+/rebuild/research/xxx/*
+!/rebuild/research/xxx/PROGRESS.md
+!/rebuild/research/xxx/FINAL_AUDIT.md
+!/rebuild/research/editor/
+/rebuild/research/editor/*
+!/rebuild/research/editor/PROGRESS.md

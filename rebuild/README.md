@@ -1,4 +1,4 @@
-# Sven Zwo rebuild
+# Sven Zwo / XXX rebuild and integrated editor
 
 The in-game editor supports objects, free scenery, terrain/teleports, random
 spawners, draw order, global themes and named multi-level folder projects.
@@ -17,8 +17,8 @@ music and closing the editor restores the previous track. Its loudness now
 matches the title theme, with the original quiet WAV backed up under runtime.
 **Ctrl+wheel** zooms, **middle-drag** pans, **0** resets the canvas, and **L/View**
 opens visibility layers. Tile brushes support left-drag painting/right-drag
-erasing, with one undo step per stroke. Later overlapping scenery receives a saved depth
-adjustment to draw above earlier world scenery; character/foreground rules remain.
+erasing, with one undo step per stroke. Scenery defaults to natural world depth;
+the sidebar footer offers explicit Stack scenery and Floor placement modes.
 Scenery supports repeated left-click placement and right-click deletion; Escape
 returns to selection. Props/Object's **Draw at bottom** keeps floor artwork beneath
 actors using the saved native depth field.
@@ -29,7 +29,10 @@ Save As. These copies preserve project edits; Ctrl+S saves the complete folder p
 See [editor controls and scope](EDITOR.md) and the persistent
 [editor progress](research/editor/PROGRESS.md).
 
-The supplied Zwo/XXX features have passed automated checks and user acceptance.
+The supplied Zwo/XXX features and integrated editor have passed automated checks
+and user acceptance. The final editor parity review was explicitly waived.
+Next is [Sven 004 and old-format conversion](research/004/PROGRESS.md), starting
+from the [retained comparative analysis](research/004/REPORT.md).
 The persistent [XXX roadmap and validation status](research/xxx/PROGRESS.md)
 retains the implementation history and native evidence.
 Source data uses `assets/ZWO` and `assets/XXX`. Both catalogs are discovered together,
@@ -128,8 +131,9 @@ contaminating one-shot playback. Music releases native stream objects as before.
 `LegacyAudioAbi.h` names verified native slots/flags. These and the v6 layout
 remain fixed contracts of the supported original build. Original animation
 tables, AI defaults and family-specific state transitions retain their behavior.
-XXX data/resources are being integrated into these same classes. Full XXX gameplay,
-004 support and the removed horse experiment are not implemented by this milestone.
+XXX data/resources and the supplied gameplay features are integrated into these
+same classes. Sven 004 support and the removed horse experiment remain outside
+the implemented game.
 
 ## Style and verification
 
@@ -185,4 +189,8 @@ The combined runtime supports the shipped Lars, Broemse and alien bonus controll
 
 Choose **2 Spieler** and a Zwo or XXX episode for local multiplayer in the combined runtime. Both sets of bindings can be checked/changed in **Steuerung**. Players share score, lives and time, with individual actions/items, contribution rows and a separate multiplayer highscore file. Multiplayer bonus rounds use two aliens. Zwo-authored episodes generate a second Sven on a nearby free, reachable tile in two-player mode, leaving the level files unchanged. **1 Spieler** retains the original single spawn; archival Zwo-only data remains single-player.
 
-Implementation/evidence/status: [XXX roadmap](research/xxx/PROGRESS.md) and [bonus/multiplayer notes](research/xxx/modes/BONUS_AND_MULTIPLAYER.md). This does not claim that all remaining XXX features or original-runtime parity work are complete.
+Implementation/evidence/status: [XXX roadmap](research/xxx/PROGRESS.md) and
+[final supplied-feature audit](research/xxx/FINAL_AUDIT.md). The user accepted
+the supplied features; unused native branches and exhaustive original-runtime
+equivalence remain outside that claim. Detailed native evidence is retained
+locally under `research`.

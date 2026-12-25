@@ -1,6 +1,9 @@
 # Sven Zwo Level Editor
 
-This is the development editor. The original `codexhandoff/data/SvenLevelEditor_m1_fix2` beta remains untouched. The older milestone README files in this directory describe its baseline, not the current behavior.
+This standalone C#/WPF editor is retained for direct archive workflows. The active
+in-game editor is documented in [rebuild/EDITOR.md](../rebuild/EDITOR.md).
+The original `codexhandoff/data/SvenLevelEditor_m1_fix2` beta remains untouched.
+Older baseline notes are under [archive/editor-milestones](../archive/editor-milestones).
 
 ## Run
 
@@ -27,7 +30,7 @@ The executable from a Release build is `editor/bin/Release/net8.0-windows/levele
 - Click/drag to select and move. **V** or **Escape** returns to Select.
 - **Ctrl/Alt-click** or right-click opens an overlap picker. **Delete** deletes the selected object; Sven cannot be deleted.
 - Arrow keys nudge scenery by 1 pixel, **Shift** by 10. Linked actors and Sven nudge by one gameplay cell. Actors snap to cells; the scenery snap checkbox controls placement and dragging.
-- **Ctrl+wheel** zooms (25–400%). Middle-drag or scrollbars navigate the level.
+- **Ctrl+wheel** zooms (25â€“400%). Middle-drag or scrollbars navigate the level.
 - **Ctrl+Z / Ctrl+Y** undo/redo; **Ctrl+S** saves; **Ctrl+O** opens a pack. Text fields retain normal text-edit shortcuts.
 - Scenery placement is one-shot. Actor and tile tools remain active. Choosing an empty palette tab returns to Select.
 - Right-click in tile mode clears a tile. Linked actor/item cells must be moved/deleted through their object tools.
